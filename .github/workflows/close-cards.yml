@@ -23,5 +23,5 @@ jobs:
           git config user.name "close-bot"
           git config user.email "close-bot@users.noreply.github.com"
           git add -A
-          git commit -m "Close English-I cards after 2026-12-06 07:30 IST"
+          git commit -m "Close Theory-I cards after 2026-12-06 07:30 IST"
           git push
